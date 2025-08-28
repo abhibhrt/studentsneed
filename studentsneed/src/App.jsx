@@ -12,7 +12,7 @@ import SignUp from './pages/auth/Signup'
 import CollegeDetails from './pages/details/CollegeDetails'
 import ApplicationForm from './pages/forms/ApplicationForm'
 import ScrollToTop from './utils/ScrollToTop'
-import StudentProfile from './pages/profile/studentProfile'
+import StudentProfile from './pages/profile/StudentProfile'
 import useStudentDataProvider from './utils/useStudentDataProvider'
 import Payment from './components/payment/Payment'
 import AboutUs from './pages/about/AboutUs'
@@ -38,7 +38,7 @@ function App() {
 
   return (
     <BrowserRouter>
-      <ScrollToTop />   {/* <-- add this */}
+      <ScrollToTop />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
