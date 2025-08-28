@@ -1,0 +1,457 @@
+/* Wrapper */
+.colleges-wrapper {
+  background-color: var(--bg-body);
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.colleges-title {
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  width: 100%;
+}
+
+/* Main Layout */
+.colleges-container {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  position: relative;
+}
+
+/* Filters Section - Desktop */
+.colleges-filters-container {
+  width: 320px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 1rem;
+  align-self: flex-start;
+  height: calc(100vh - 2rem);
+  transition: all 0.3s ease;
+}
+
+.colleges-filters {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+  max-height: 100%;
+}
+
+.colleges-filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-light);
+}
+
+.colleges-filters-title {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.colleges-clear-filters {
+  background-color: transparent;
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.colleges-clear-filters:hover {
+  background-color: var(--color-error);
+  color: var(--color-white);
+}
+
+/* Filter inputs uniform */
+.colleges-search-input,
+.colleges-select {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.colleges-search-input{
+  width: 90%;
+  padding: 0.65rem 5%;
+}
+
+.colleges-search-input:focus,
+.colleges-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.colleges-range-filter {
+  margin-bottom: 1.5rem;
+}
+
+.colleges-range-filter label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.colleges-range-values {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.colleges-slider {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  -webkit-appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-light);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.colleges-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.colleges-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  background: var(--color-secondary);
+}
+
+.colleges-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.colleges-checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}
+
+/* Colleges Content */
+.colleges-content {
+  flex: 1;
+  padding-bottom: 2rem;
+}
+
+.colleges-results-count {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.colleges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.colleges-card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  animation: fadeIn 0.5s ease;
+}
+
+.colleges-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.colleges-card-image-container {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+
+.colleges-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.colleges-card:hover .colleges-card-img {
+  transform: scale(1.05);
+}
+
+.colleges-card-scholarship {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--color-accent);
+  color: var(--color-dark);
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  animation: pulse 2s infinite;
+}
+
+.colleges-card-content {
+  padding: 1.25rem;
+}
+
+.colleges-card-title {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  line-height: 1.3;
+}
+
+.colleges-card-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.colleges-card-label {
+  font-weight: 600;
+  margin-right: 0.5rem;
+  color: var(--text-secondary);
+  min-width: 120px;
+}
+
+.colleges-card-placement {
+  margin-left: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.colleges-card-placement.high {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--color-success);
+}
+
+.colleges-card-placement.medium {
+  background-color: rgba(250, 204, 21, 0.15);
+  color: var(--color-warning);
+}
+
+.colleges-card-placement.low {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: var(--color-error);
+}
+
+.colleges-card-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.6rem 1.25rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.colleges-card-link:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.colleges-no-results {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  grid-column: 1 / -1;
+  padding: 3rem;
+}
+
+/* Filter Toggle Button - Mobile */
+.colleges-filter-toggle {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1001;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.colleges-filter-toggle:hover {
+  background-color: var(--color-secondary);
+  transform: scale(1.05);
+}
+
+/* Mobile Overlay */
+.colleges-mobile-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.colleges-mobile-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(245, 158, 11, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .colleges-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .colleges-filters-container {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 85%;
+    max-width: 400px;
+    height: 100vh;
+    z-index: 1000;
+    background-color: var(--bg-body);
+    padding: 1rem;
+    transition: left 0.3s ease;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .colleges-filters-container.active {
+    left: 0;
+  }
+  
+  .colleges-filters {
+    height: calc(100% - 2rem);
+    overflow-y: auto;
+  }
+  
+  .colleges-filter-toggle {
+    display: flex;
+  }
+  
+  .colleges-mobile-overlay {
+    display: block;
+  }
+  
+  .colleges-content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .colleges-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .colleges-title {
+    font-size: 1.75rem;
+  }
+  
+  .colleges-card-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .colleges-card-label {
+    margin-bottom: 0.25rem;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .colleges-wrapper {
+    padding: 0.75rem;
+  }
+  
+  .colleges-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .colleges-card-image-container {
+    height: 160px;
+  }
+  
+  .colleges-card-content {
+    padding: 1rem;
+  }
+  
+  .colleges-card-title {
+    font-size: 1.1rem;
+  }
+}

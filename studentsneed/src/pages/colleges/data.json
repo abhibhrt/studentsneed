@@ -1,0 +1,43 @@
+[
+  {
+    "_id": "68af52f6ce5cfa997eaf207b",
+    "name": "IIIT B",
+    "city": "Bhopal",
+    "description": "Techno India is one of the leading universities in India with strong emphasis on engineering and management studies.",
+    "annualFees": 500000,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/TGNSWiF1DrY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAuPE-KTBi72iOu1f29XYvVmXuYDw",
+        "public_id": "college1_demo",
+        "_id": "68af52f6ce5cfa997eaf207c"
+      },
+      {
+        "url": "https://education.sakshi.com/sites/default/files/2023-06/iiit%20bhopal.jpg",
+        "public_id": "college2_demo",
+        "_id": "68af52f6ce5cfa997eaf207d"
+      }
+    ],
+    "courses": [
+      {
+        "name": "B.Tech Computer Science",
+        "feeStructure": "https://res.cloudinary.com/demo/raw/upload/v1234567890/btech_cs.pdf",
+        "seatsAvailable": 120,
+        "_id": "68af52f6ce5cfa997eaf207e"
+      },
+      {
+        "name": "MBA Finance",
+        "feeStructure": "https://res.cloudinary.com/demo/raw/upload/v1234567890/mba_finance.pdf",
+        "seatsAvailable": 60,
+        "_id": "68af52f6ce5cfa997eaf207f"
+      }
+    ],
+    "website": "https://www.technoindiauniversity.ac.in",
+    "scholarshipAvailable": true,
+    "placement": {
+      "percentage": 85,
+      "highestPackage": 2500000,
+      "averagePackage": 600000
+    },
+    "isActive": true
+  }
+]

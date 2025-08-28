@@ -1,0 +1,318 @@
+/* Navbar.css */
+
+/* Navbar Container */
+.navbar-container {
+    background-color: var(--bg-card);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.navbar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+/* Logo */
+.navbar-logo-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    color: var(--text-primary);
+}
+
+.navbar-logo-link>span {
+    color: var(--color-primary);
+}
+
+.navbar-logo-link>span>span {
+    color: var(--color-secondary);
+}
+
+.navbar-logo-link:hover {
+    color: var(--color-secondary);
+    transform: scale(1.05);
+}
+
+/* Desktop Menu */
+.navbar-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 500;
+    padding: 0.5rem 0.8rem;
+    border-radius: 0.4rem;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+
+.navbar-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--color-primary);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.navbar-link:hover {
+    color: var(--color-primary);
+}
+
+a.active {
+    color: var(--color-primary);
+}
+
+.navbar-link:hover::after {
+    width: 80%;
+    left: 10%;
+}
+
+/* Auth Links */
+.navbar-auth {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar-link-signin {
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-link-signin:hover {
+    color: var(--color-primary);
+    background-color: rgba(37, 99, 235, 0.1);
+}
+
+.navbar-link-signup {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.4rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--color-primary);
+}
+
+.navbar-link-signup.active {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.navbar-link-signup:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* User Section */
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.navbar-user-infocont {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .5rem;
+}
+
+.navbar-user-info{
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-user-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.navbar-user-avatar.active{
+    background: linear-gradient(135deg,  var(--color-accent),var(--color-secondary));
+    color: var(--color-white);
+}
+
+.navbar-username {
+    font-weight: 500;
+    color: var(--text-primary);
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+.navbar-name{
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.navbar-link-logout {
+    background: transparent;
+    border: 1px solid var(--color-error);
+    color: var(--color-error);
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar-link-logout:hover {
+    background-color: var(--color-error);
+    color: white;
+}
+
+/* Mobile Toggle Button */
+.navbar-mobile-toggle {
+    display: none;
+}
+
+.navbar-icon {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.4rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-icon:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.navbar-icon-svg {
+    width: 2rem;
+    height: 2rem;
+    color: var(--color-black);
+    transition: all 0.3s ease;
+}
+
+/* Mobile Menu */
+.navbar-mobile-menu {
+    display: none;
+    background-color: var(--bg-card);
+    padding: 1rem 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    animation: slideDown 0.3s ease forwards;
+}
+
+.navbar-mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* User section in mobile menu */
+.navbar-mobile-links .navbar-user {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+.navbar-mobile-links .navbar-user-avatar {
+    margin-bottom: 0.5rem;
+}
+
+.navbar-mobile-links .navbar-link-logout {
+    margin-top: 0.5rem;
+    width: 100%;
+    text-align: center;
+}
+
+/* Animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .navbar-links,
+    .navbar-auth {
+        display: none;
+    }
+
+    .navbar-mobile-toggle {
+        display: block;
+    }
+
+    .navbar-mobile-menu {
+        display: block;
+    }
+
+    .navbar-link,
+    .navbar-link-signin,
+    .navbar-link-signup {
+        padding: 0.8rem 1rem;
+        display: block;
+    }
+
+    .navbar-link-signup {
+        justify-content: center;
+        margin-top: 0.5rem;
+    }
+}
+
+/* Navbar scroll effect */
+.navbar-scrolled {
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}

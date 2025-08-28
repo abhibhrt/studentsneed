@@ -1,0 +1,359 @@
+/* CollegeDetails.css */
+.college-details-container {
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--bg-body);
+  min-height: 100vh;
+  animation: fadeIn 0.6s ease;
+}
+
+.college-details-title {
+  color: var(--color-primary);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.college-details-apply>button{
+  color: var(--color-white);
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.college-apply-unsigned{
+  background-color: var(--color-accent);
+}
+
+.college-apply-signed{
+  background-color: var(--color-primary);
+}
+
+.college-details-apply>button:hover{
+  background-color: var(--color-secondary);
+}
+
+.college-details-city {
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Slideshow Styles */
+.college-details-slideshow {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  margin-bottom: 2.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.college-details-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.college-details-slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.8);
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.college-details-slide-btn:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.college-details-slide-btn.prev {
+  left: 20px;
+}
+
+.college-details-slide-btn.next {
+  right: 20px;
+}
+
+/* Description */
+.college-details-description {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Titles */
+.college-details-section-title {
+  color: var(--color-secondary);
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-light);
+}
+
+/* Info Sections */
+.college-details-info,
+.college-details-placement {
+  background-color: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.college-details-info:hover,
+.college-details-placement:hover {
+  transform: translateY(-5px);
+}
+
+.college-details-item {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.college-details-item strong {
+  color: var(--text-secondary);
+  min-width: 180px;
+  margin-right: 1rem;
+}
+
+.college-details-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.college-details-link:hover {
+  color: var(--color-secondary);
+  text-decoration: underline;
+}
+
+/* Courses Section */
+.college-details-courses {
+  margin-bottom: 2rem;
+}
+
+.college-details-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.college-details-course-card {
+  background-color: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  animation: slideUp 0.5s ease;
+}
+
+.college-details-course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.college-details-course-title {
+  color: var(--color-primary);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.college-details-course-info {
+  color: var(--text-primary);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+}
+
+.college-details-course-info strong {
+  color: var(--text-secondary);
+  min-width: 140px;
+  margin-right: 1rem;
+}
+
+/* Not Found Message */
+.college-details-not-found {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .college-details-container {
+    padding: 1.5rem;
+  }
+  
+  .college-details-title {
+    font-size: 2.2rem;
+  }
+  
+  .college-details-slideshow {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .college-details-container {
+    padding: 1rem;
+  }
+  
+  .college-details-title {
+    font-size: 1.8rem;
+  }
+  
+  .college-details-city {
+    font-size: 1.1rem;
+  }
+  
+  .college-details-slideshow {
+    height: 300px;
+  }
+  
+  .college-details-section-title {
+    font-size: 1.5rem;
+  }
+  
+  .college-details-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .college-details-item strong {
+    margin-bottom: 0.3rem;
+    min-width: auto;
+  }
+  
+  .college-details-course-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .college-details-course-info strong {
+    margin-bottom: 0.3rem;
+    min-width: auto;
+  }
+  
+  .college-details-courses-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .college-details-slide-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .college-details-title {
+    font-size: 1.6rem;
+  }
+  
+  .college-details-slideshow {
+    height: 250px;
+  }
+  
+  .college-details-description {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  
+  .college-details-info,
+  .college-details-placement,
+  .college-details-course-card {
+    padding: 1.2rem;
+  }
+  
+  .college-details-course-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* Add these to your CollegeDetails.css file */
+
+.college-details-loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+}
+
+.text-success {
+  color: var(--color-success);
+  margin-left: 0.5rem;
+  font-weight: 500;
+}
+
+.text-error {
+  color: var(--color-error);
+  margin-left: 0.5rem;
+  font-weight: 500;
+}
+
+/* Add these to your :root variables if not already present */
+:root {
+  /* ... your existing variables ... */
+  
+  /* Additional utility classes */
+  --transition-normal: all 0.3s ease;
+  --shadow-normal: 0 4px 15px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.1);
+}

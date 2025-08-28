@@ -1,0 +1,38 @@
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #009b8c;
+  --color-secondary: #828282;
+  --color-accent: #f59e0b;
+
+  /* Neutral Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-dark: #111827;
+  --color-light: #f3f4f6;
+  --color-muted: #9ca3af;
+
+  /* Feedback Colors */
+  --color-success: #10b981;
+  --color-warning: #facc15;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* Backgrounds */
+  --bg-body: var(--color-light);
+  --bg-card: #ffffff;
+
+  /* Text Colors */
+  --text-primary: var(--color-dark);
+  --text-secondary: var(--color-muted);
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+*{
+  font-family: 'Arial', sans-serif;
+}
